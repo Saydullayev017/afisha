@@ -1,0 +1,16 @@
+{
+  "name": "constitution-day-billboard",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Автономная вертикальная афиша ко Дню Конституции Узбекистана",
+  "type": "module",
+  "scripts": {
+    "dev": "node scripts/serve.mjs",
+    "start": "node scripts/serve.mjs",
+    "fonts": "node scripts/embed-fonts.mjs",
+    "check": "node --check script.js && node --check scripts/serve.mjs && node --check scripts/embed-fonts.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

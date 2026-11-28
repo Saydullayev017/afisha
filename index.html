@@ -1,0 +1,254 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#061b22" />
+    <meta name="description" content="8 декабря — День Конституции Республики Узбекистан. Праздничная анимированная афиша." />
+    <title>8 декабря · День Конституции Узбекистана</title>
+    <link rel="icon" href="./assets/flag.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="./assets/fonts/fonts.css" />
+    <link rel="stylesheet" href="./styles.css" />
+    <script src="./script.js" defer></script>
+  </head>
+  <body>
+    <svg class="svg-library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <defs>
+        <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+          <stop stop-color="#fff1c6" />
+          <stop offset=".28" stop-color="#d9b773" />
+          <stop offset=".55" stop-color="#fff0bd" />
+          <stop offset=".8" stop-color="#b88c49" />
+          <stop offset="1" stop-color="#ead098" />
+        </linearGradient>
+        <symbol id="rosette" viewBox="0 0 100 100">
+          <path d="m50 4 13 19 23-9-9 23 19 13-19 13 9 23-23-9-13 19-13-19-23 9 9-23L4 50l19-13-9-23 23 9Z" fill="none" stroke="currentColor" stroke-width="1.5" />
+          <path d="m50 19 9 22 22 9-22 9-9 22-9-22-22-9 22-9Z" fill="none" stroke="currentColor" stroke-width="1" />
+          <circle cx="50" cy="50" r="7" fill="currentColor" />
+        </symbol>
+        <symbol id="corner" viewBox="0 0 150 150">
+          <path d="M4 148V4h144M17 113V17h96M31 82V31h51" fill="none" stroke="currentColor" stroke-width="1.3" />
+          <path d="m17 45 28-28 28 28-28 28Zm14 0 14-14 14 14-14 14Z" fill="none" stroke="currentColor" stroke-width="1.3" />
+          <path d="M4 95 17 82 4 69m91-65L82 17 69 4" fill="none" stroke="currentColor" stroke-width="1.3" />
+          <circle cx="45" cy="45" r="3" fill="currentColor" />
+        </symbol>
+      </defs>
+    </svg>
+
+    <main class="display" aria-label="Праздничная афиша ко Дню Конституции Республики Узбекистан">
+      <div class="poster" id="poster" data-scene="0">
+        <div class="background" aria-hidden="true">
+          <img class="flag-fallback" id="flagFallback" src="./assets/flag.svg" alt="" />
+          <canvas class="flag-canvas" id="flagCanvas"></canvas>
+          <div class="atmosphere"></div>
+          <div class="light light--blue"></div>
+          <div class="light light--green"></div>
+          <div class="geometric-texture"></div>
+          <div class="particles" id="particles"></div>
+          <div class="grain"></div>
+        </div>
+
+        <div class="frame" aria-hidden="true">
+          <svg class="corner corner--tl"><use href="#corner" /></svg>
+          <svg class="corner corner--tr"><use href="#corner" /></svg>
+          <svg class="corner corner--bl"><use href="#corner" /></svg>
+          <svg class="corner corner--br"><use href="#corner" /></svg>
+          <div class="frame-line frame-line--left"></div>
+          <div class="frame-line frame-line--right"></div>
+        </div>
+
+        <div class="masthead">
+          <svg aria-hidden="true"><use href="#rosette" /></svg>
+          <span>ЗАКОН. ДОСТОИНСТВО. СВОБОДА.</span>
+        </div>
+
+        <header class="heading">
+          <div class="date"><span></span><p>8 ДЕКАБРЯ</p><span></span></div>
+          <h1><span class="heading-intro">С Днём</span><span class="heading-main">Конституции</span></h1>
+          <p class="heading-country">РЕСПУБЛИКИ УЗБЕКИСТАН</p>
+          <div class="heading-flourish" aria-hidden="true"><i></i><b></b><i></i></div>
+        </header>
+
+        <div class="aureole" aria-hidden="true">
+          <svg viewBox="0 0 1000 900" fill="none">
+            <defs>
+              <linearGradient id="arch-fade" x1="0" y1="0" x2="0" y2="1">
+                <stop stop-color="#dec48a" stop-opacity=".32" />
+                <stop offset=".6" stop-color="#dec48a" stop-opacity=".12" />
+                <stop offset="1" stop-color="#dec48a" stop-opacity="0" />
+              </linearGradient>
+            </defs>
+            <path d="M139 835V427c0-175 161-236 361-378 200 142 361 203 361 378v408" stroke="url(#arch-fade)" stroke-width="1.4" />
+            <path d="M158 835V429c0-164 151-219 342-356 191 137 342 192 342 356v406" stroke="url(#arch-fade)" stroke-width=".6" />
+            <path d="M111 770V425c0-187 174-253 389-406 215 153 389 219 389 406v345" stroke="url(#arch-fade)" stroke-width=".7" stroke-dasharray="2 13" />
+            <circle cx="500" cy="485" r="307" stroke="#b6d9c1" stroke-opacity=".07" />
+            <circle cx="500" cy="485" r="277" stroke="#b6d9c1" stroke-opacity=".05" stroke-dasharray="2 12" />
+            <use href="#rosette" x="469" y="20" width="62" height="62" color="#d7b875" />
+          </svg>
+          <div class="hero-glow"></div>
+          <div class="pedestal-glow"></div>
+        </div>
+
+        <div class="scenes" aria-live="off">
+          <section class="scene scene--map is-active" data-index="0" aria-labelledby="map-heading">
+            <div class="scene-eyebrow"><span></span>НАША РОДИНА<span></span></div>
+            <div class="visual visual--map" role="img" aria-label="Светящаяся карта Узбекистана в цветах государственного флага">
+              <svg class="country-map" viewBox="0 0 900 620" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                  <path id="country-outline" d="M540.9 548.4 542.1 511.7 482.3 486 435.3 456.7 406 428.4 354.6 387 332.5 325.1 317.5 314.2 268.9 317 251.7 304.7 246.9 256.8 186.3 225.1 148.5 260 110.1 280.6 117.5 310.9 66.8 311.7 65 90.5 180.7 55 189.1 60.2 258.7 103.2 295.5 125.9 338.4 179.9 391.1 171.2 468.2 166.5 522 210.3 518.6 270.5 540.5 270.9 549.7 320.1 606.8 322 619.1 350.5 635.9 350.1 655.5 307.2 714.8 265.3 740.6 254.2 753.9 260.1 716.2 299 749.3 321.6 781.4 306.6 834.6 338.2 777.1 381.5 742.9 375.5 724.3 377.1 717.9 360.4 727.3 332.6 667.2 346.5 652.9 385 631.5 418.2 594 415.4 582.4 441.8 615.4 456.1 625.1 500.8 599.8 561.5 565.9 548.8Z" />
+                  <clipPath id="country-clip"><use href="#country-outline" /></clipPath>
+                  <linearGradient id="map-sheen" x1="0" y1="0" x2="1" y2="1">
+                    <stop stop-color="#c3f6e8" stop-opacity=".24" />
+                    <stop offset=".5" stop-color="#083b39" stop-opacity=".12" />
+                    <stop offset="1" stop-color="#071e24" stop-opacity=".65" />
+                  </linearGradient>
+                  <pattern id="map-grid" width="23" height="23" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#fff" opacity=".2" /></pattern>
+                  <filter id="map-glow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="10" /></filter>
+                </defs>
+                <use class="map-shadow" href="#country-outline" fill="#020e15" transform="translate(0 23)" />
+                <use class="map-aura" href="#country-outline" fill="none" stroke="#71d5b0" stroke-width="8" filter="url(#map-glow)" />
+                <g clip-path="url(#country-clip)">
+                  <image href="./assets/flag.svg" x="64" y="52" width="774" height="513" preserveAspectRatio="none" />
+                  <path d="M0 0h900v620H0Z" fill="url(#map-sheen)" />
+                  <path d="M0 0h900v620H0Z" fill="url(#map-grid)" />
+                  <rect class="map-light-sweep" x="-250" y="0" width="190" height="700" fill="#fff" opacity=".1" transform="rotate(-25)" />
+                </g>
+                <use href="#country-outline" fill="none" stroke="#fff2ca" stroke-opacity=".3" stroke-width="1.2" />
+                <use class="map-line" href="#country-outline" fill="none" stroke="url(#gold)" stroke-width="2.6" />
+                <g class="map-cities" fill="#fff0c4">
+                  <circle class="city-pulse" cx="663" cy="312" r="14" fill="none" stroke="#fff0c4" />
+                  <circle cx="663" cy="312" r="5" />
+                  <path d="m674 305 22-23h87" fill="none" stroke="#fff0c4" stroke-width="1" />
+                  <text x="700" y="272">ТАШКЕНТ</text>
+                  <circle cx="561" cy="411" r="4" />
+                  <text x="577" y="439">САМАРКАНД</text>
+                  <circle cx="447" cy="404" r="3" />
+                  <circle cx="264" cy="307" r="3" />
+                </g>
+              </svg>
+              <div class="map-baseline"><span></span><svg aria-hidden="true"><use href="#rosette" /></svg><span></span></div>
+            </div>
+            <div class="scene-copy">
+              <p class="copy-eyebrow">ЕДИНСТВО НАРОДА</p>
+              <h2 id="map-heading">Одна страна.<br /><span>Общее будущее.</span></h2>
+              <p class="copy-description">Сила страны — в каждом из нас.</p>
+            </div>
+          </section>
+
+          <section class="scene scene--book" data-index="1" aria-labelledby="book-heading" aria-hidden="true">
+            <div class="scene-eyebrow"><span></span>ОСНОВНОЙ ЗАКОН<span></span></div>
+            <div class="visual visual--book" role="img" aria-label="Объёмная книга Конституции раскрывается, её страницы перелистываются">
+              <div class="book-shadow"></div>
+              <div class="book-float">
+                <div class="book-position">
+                  <div class="book">
+                    <div class="book-back"></div>
+                    <div class="book-page-stack"></div>
+                    <div class="book-inside">
+                      <span class="page-running-title">ОСНОВНОЙ ЗАКОН</span>
+                      <svg class="page-rosette" aria-hidden="true"><use href="#rosette" /></svg>
+                      <strong>Человек.<br />Его права<br />и свободы.</strong>
+                      <span class="page-rule"></span>
+                      <i class="page-line"></i><i class="page-line"></i><i class="page-line page-line--short"></i>
+                      <span class="page-number">8</span>
+                    </div>
+                    <div class="turning-page turning-page--one" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span></div>
+                    <div class="turning-page turning-page--two" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></div>
+                    <div class="book-cover">
+                      <div class="cover-front">
+                        <div class="cover-border"></div>
+                        <p class="cover-country">РЕСПУБЛИКА<br />УЗБЕКИСТАН</p>
+                        <svg class="cover-rosette" aria-hidden="true"><use href="#rosette" /></svg>
+                        <strong>КОНСТИТУЦИЯ</strong>
+                        <div class="cover-rule"></div>
+                        <span class="cover-subtitle">ОСНОВНОЙ ЗАКОН</span>
+                        <svg class="cover-bottom-rosette" aria-hidden="true"><use href="#rosette" /></svg>
+                      </div>
+                      <div class="cover-back">
+                        <svg aria-hidden="true"><use href="#rosette" /></svg>
+                        <p>Права<br />Свобода<br />Достоинство</p>
+                        <div class="inside-flourish"></div>
+                      </div>
+                    </div>
+                    <div class="book-bookmark"></div>
+                  </div>
+                </div>
+              </div>
+              <div class="book-spark book-spark--one"></div><div class="book-spark book-spark--two"></div>
+            </div>
+            <div class="scene-copy">
+              <p class="copy-eyebrow">В ОСНОВЕ — ЧЕЛОВЕК</p>
+              <h2 id="book-heading">Права. Свобода.<br /><span>Достоинство.</span></h2>
+              <p class="copy-description">Ценности, которые нас объединяют.</p>
+            </div>
+          </section>
+
+          <section class="scene scene--justice" data-index="2" aria-labelledby="justice-heading" aria-hidden="true">
+            <div class="scene-eyebrow"><span></span>СИЛА СПРАВЕДЛИВОСТИ<span></span></div>
+            <div class="visual visual--justice" role="img" aria-label="Золотые весы правосудия плавно приходят в равновесие">
+              <svg class="justice-scales" viewBox="0 0 800 720" xmlns="http://www.w3.org/2000/svg" fill="none">
+                <defs>
+                  <linearGradient id="metal" x1="0" y1="0" x2="1" y2="0">
+                    <stop stop-color="#8b6536" /><stop offset=".2" stop-color="#e1bc76" /><stop offset=".46" stop-color="#fff1c2" /><stop offset=".67" stop-color="#c9984e" /><stop offset="1" stop-color="#edcf90" />
+                  </linearGradient>
+                  <linearGradient id="pan-metal" x1="0" y1="0" x2="0" y2="1">
+                    <stop stop-color="#ffe8ac" /><stop offset=".3" stop-color="#dab169" /><stop offset=".75" stop-color="#94703f" /><stop offset="1" stop-color="#e3bf7d" />
+                  </linearGradient>
+                </defs>
+                <ellipse cx="400" cy="648" rx="243" ry="28" fill="#c4a45e" opacity=".06" />
+                <ellipse cx="400" cy="648" rx="172" ry="10" fill="#020f15" opacity=".7" />
+                <path d="m386 203-12 373h52l-12-373Z" fill="url(#metal)" />
+                <path d="M395 224v335" stroke="#fff0c2" stroke-width="2" opacity=".65" />
+                <path d="M375 563h50l15 24h-80Z" fill="url(#metal)" />
+                <rect x="340" y="587" width="120" height="17" rx="5" fill="url(#metal)" />
+                <path d="m308 605-28 25h240l-28-25Z" fill="url(#pan-metal)" />
+                <rect x="269" y="629" width="262" height="12" rx="5" fill="url(#metal)" />
+                <path d="M287 632h226" stroke="#fff0be" stroke-opacity=".7" />
+                <g class="balance-beam">
+                  <path d="M158 206c72-16 125-54 242-38 117-16 170 22 242 38" stroke="url(#metal)" stroke-width="13" stroke-linecap="round" />
+                  <path d="M160 203c73-16 125-52 240-37 115-15 167 21 240 37" stroke="#ffedb5" stroke-width="2" stroke-linecap="round" />
+                  <path d="m150 206 12-17 12 17-12 17Zm476 0 12-17 12 17-12 17Z" fill="url(#metal)" />
+                  <g class="balance-pan balance-pan--left">
+                    <circle cx="162" cy="208" r="8" stroke="#ebce8d" stroke-width="3" />
+                    <path d="m162 217-100 204m100-204 100 204m-100-204v204" stroke="#d9b570" stroke-width="2.5" />
+                    <path d="M53 422c12 58 56 88 109 88s97-30 109-88Z" fill="url(#pan-metal)" />
+                    <path d="M62 435c21 11 54 15 100 15s79-4 100-15" stroke="#ffedb5" stroke-opacity=".5" />
+                    <ellipse cx="162" cy="422" rx="109" ry="13" fill="#b89354" stroke="#ffe8ad" stroke-width="2" />
+                    <ellipse cx="162" cy="421" rx="93" ry="7" fill="#25372e" />
+                    <path d="M143 506h38" stroke="#ffe8ad" stroke-width="3" stroke-linecap="round" />
+                  </g>
+                  <g class="balance-pan balance-pan--right">
+                    <circle cx="638" cy="208" r="8" stroke="#ebce8d" stroke-width="3" />
+                    <path d="m638 217-100 204m100-204 100 204m-100-204v204" stroke="#d9b570" stroke-width="2.5" />
+                    <path d="M529 422c12 58 56 88 109 88s97-30 109-88Z" fill="url(#pan-metal)" />
+                    <path d="M538 435c21 11 54 15 100 15s79-4 100-15" stroke="#ffedb5" stroke-opacity=".5" />
+                    <ellipse cx="638" cy="422" rx="109" ry="13" fill="#b89354" stroke="#ffe8ad" stroke-width="2" />
+                    <ellipse cx="638" cy="421" rx="93" ry="7" fill="#25372e" />
+                    <path d="M619 506h38" stroke="#ffe8ad" stroke-width="3" stroke-linecap="round" />
+                  </g>
+                </g>
+                <circle cx="400" cy="178" r="31" fill="#123e36" stroke="url(#metal)" stroke-width="4" />
+                <use href="#rosette" x="376" y="154" width="48" height="48" color="#efd49b" />
+                <path d="m400 111-9 28h18Z" fill="url(#metal)" />
+                <circle cx="400" cy="106" r="5" fill="#fff0bf" />
+              </svg>
+            </div>
+            <div class="scene-copy">
+              <p class="copy-eyebrow">ОПОРА МИРА И БЛАГОПОЛУЧИЯ</p>
+              <h2 id="justice-heading">Сила закона.<br /><span>Торжество справедливости.</span></h2>
+              <p class="copy-description">Во имя человека. Во благо страны.</p>
+            </div>
+          </section>
+        </div>
+
+        <footer class="footer">
+          <div class="footer-ornament" aria-hidden="true"><span></span><svg><use href="#rosette" /></svg><span></span></div>
+          <p>С ПРАЗДНИКОМ, УЗБЕКИСТАН!</p>
+          <div class="scene-progress" aria-hidden="true">
+            <span class="progress-segment is-active"></span><span class="progress-segment"></span><span class="progress-segment"></span>
+          </div>
+        </footer>
+      </div>
+    </main>
+  </body>
+</html>
